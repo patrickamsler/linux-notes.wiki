@@ -20,7 +20,20 @@ Contains information about processes. One directory per process/PID.
 ### /sys
 Information about the systems hardware and kernel modules.
 
+### /dev
+Virtual file system that lists every device that is attached to the system represented as a file. Data from devices can be read with file operations. Every data written to a file will be redirected to the device. 
+
+`echo test > /dev/stdout` redirects to stdout
+
+`/dev/sda` first hard disk that the Kernel can recognize. SD stands for sata disk.
+
+`/dev/sda1` `/dev/sda2` partition one and two on the first hard disk. A stands for the first disk. The numbers indicate the partition.
+
+`fdisk -l /dev/sda` list information about the partition
+
 ## Devices
+`df` Reports on drive capacities and used and free space.
+
 `lspci` Information about attached PCI devices
 
 `lsusb` Information about USB devices
@@ -32,14 +45,3 @@ Information about the systems hardware and kernel modules.
 `mount` list all existing mounts
 
 `swapon --summary` information about the swap partition and files
-
-### /dev
-Virtual file system that lists every device that is attached to the system represented as a file. Data from devices can be read with file operations. Every data written to a file will be redirected to the device. 
-
-`echo test > /dev/stdout` redirects to stdout
-
-`/dev/sda` first hard disk that the Kernel can recognize. SD stands for sata disk.
-
-`/dev/sda1` `/dev/sda2` partition one and two on the first hard disk. A stands for the first disk. The numbers indicate the partition.
-
-`fdisk -l /dev/sda` list information about the partition
