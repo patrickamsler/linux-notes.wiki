@@ -54,12 +54,3 @@ Virtual file system that lists every device that is attached to the system repre
 `/dev/sda1` `/dev/sda2` partition one and two on the first hard disk. A stands for the first disk. The numbers indicate the partition.
 
 `fdisk -l /dev/sda` list information about the partition
-
-### LVM
-![](https://github.com/patrickamsler/linux-notes/blob/master/images/lvm-layout.png?raw=true)
-
-`pvs` list physical volumes
-
-`vgs` list volume groups
-
-`lvs` list the logical volumes
