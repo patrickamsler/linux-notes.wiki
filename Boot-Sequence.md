@@ -17,7 +17,7 @@ Located in the master boot record, the first 512 bytes of the physical disk. `/b
 ### systemd
 Replacement for init process that is used be the most Linux distributions nowadays. Starts processes in parallel. It can also listen to events e.g. if new hardware gets attached. Systemd has instructions for each daemon that it starts in a text file, so called unit files.
 
-![alt text](images/linux-boot-process-systemd.jpg)
+![](https://github.com/patrickamsler/linux-notes/blob/master/images/linux-boot-process-systemd.jpg?raw=true)
 
 `/usr/lib/systemd/system` Unit file location provided by package installation
 
