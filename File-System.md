@@ -38,7 +38,7 @@ Information about the systems hardware and kernel modules.
 
 `lscpu` Information about the processor
 
-`lsblk` Information about block devices
+`lsblk -f` Information about block devices
 
 `mount` list all existing mounts
 
