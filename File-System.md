@@ -20,17 +20,6 @@ Contains information about processes. One directory per process/PID.
 ### /sys
 Information about the systems hardware and kernel modules.
 
-
-## Kernel Utilities
-`uname` Displays information about the kernel
-
-`lsmod` Displays all loaded kernel modules
-
-`modinfo ${moduleName}` Displays info about a kernel module
-
-`modprobe` Load and unload modules dynamically
-
-
 ## Devices
 `lspci` Information about attached PCI devices
 
