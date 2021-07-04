@@ -5,9 +5,25 @@
 
 `/home/user1` each user on the system gets an home directory
 
-`/boot` Linux kernel and supporting files
+`/boot` Linux kernel, GRUB and supporting files
 
 `/opt` optional software
+
+`/etc` system-wide configuration files. User specifc configuration is stored in the users home directory
+
+`/usr` user binaries and read-only data
+
+### Binaries
+`/bin` essential binaries that must be present when booting
+
+`/usr/bin` additional binaries such as firefox (/usr may be on a different partition)
+
+`/sbin` contains essential system administration binaries intended to run by the root user
+
+### Libraries
+`/lib` contains libraries needed by `/bin` and `/sbin`
+
+`/usr/lib` contains libraries needed by `/usr/bin`
 
 ## Pseudo File System
 Directories created in memory and mounted after boot sequence.
