@@ -36,9 +36,27 @@ Package file `.deb`
 * how and where to install the files that come with the package
 * listing of required dependencies 
 
-`sudo dpkg-deb -c htop_2.1.0-3_amd64.deb` shows all files the package is going to install
+`dpkg --info htop_2.1.0-3_amd64.deb` displays information about a package file
 
-`sudo dpkg -L nginx-common` list all files of the packag installed on the system
+`dpkg -l nginx` lists out installed packages that match the `nginx` 
+
+`dpkg-deb -c htop_2.1.0-3_amd64.deb` shows all files the package is going to install
+
+`dpkg -i htop_2.1.0-3_amd64.deb` installs the specified package
+
+`dpkg --status htop` same as info but less information
+
+`dpkg --status htop` same as info but less information
+
+`dpkg -L nginx-common` list all files of the packag installed on the system
+
+`dpkg -r htop` removes the package but leaves the configuration files behind
+
+`dpkg -P htop` removes the package and the configuration files
+
+`dpkg -S nigx` searchs through the package database for a file specified `nginx`
+
+`dpkg-reconfigure` 
 
 ## YUM and RPM
 
