@@ -109,6 +109,8 @@ Package file `.rpm`
 
 `rpm -q mc` query installed package
 
+`rpm -ql mc` list files of the installed package
+
 `rpm -U mc` upgrades an newer version of the package
 
 `rpm -e mc` erases an installed package
