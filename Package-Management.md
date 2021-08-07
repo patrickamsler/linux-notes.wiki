@@ -59,6 +59,8 @@ Package file `.deb`
 # RHEL
 
 ## YUM Yellowdog Update Manger
+[YUM COMMAND CHEAT SHEET](https://access.redhat.com/sites/default/files/attachments/rh_yum_cheatsheet_1214_jcs_print-1.pdf)
+
 `/etc/yum.conf` global configuration file
 
 `/etc/yum.repos.d/` each repository has its own configuration file inside this directory 
