@@ -1,6 +1,6 @@
-## Debian
+# Debian
 
-### Advanced Package Tool APT
+## Advanced Package Tool APT
 
 `/etc/apt/sources.list` repository locations for packages
 
@@ -28,7 +28,7 @@
 
 `apt list --installed` shows all installed packages
 
-### Debian Package dpkg
+## Debian Package dpkg
 
 Package file `.deb`
 * application and/or libs
@@ -56,5 +56,65 @@ Package file `.deb`
 
 `dpkg-reconfigure` 
 
-## YUM and RPM
+# RHEL
+
+## YUM Yellowdog Update Manger
+`/etc/yum.conf` global configuration file
+
+`/etc/yum.repos.d/` each repository has its own configuration file inside this directory 
+
+`/etc/yum.repos.d/redhat-rhui.repo/` repository file
+
+`yum update` searches online repositories for updated packages and then upgrades packages
+
+`yum search httpd` searches the repositories for packages with the string `httpd`
+
+`yum info` lists information about a specific package
+
+`yum list installed` displays all installed packages
+
+`yum clean all` cleans up cache information
+
+`yum install httpd -y` install httpd package without asking for permission
+
+`yum remove` uninstalls a package, leaves dependencies behind
+
+`yum autoremove` uninstall package and all its dependencies
+
+`yum whatprovides httpd` find out what package provides a specified file name
+
+`yum reinstall httpd` reinstalls a specified package
+
+`yumdownloader httpd` downloads the package without installing it
+
+## RPM
+
+Package file `.rpm`
+* Aplication or utility
+* Default configuration files
+* How and where to install the files that come with the package
+* Listing of dependencies that the package requires
+
+`/var/lib/rpm` rpm database
+
+`rpm -qpi mc-4.8.19-9.el8.x86_64.rpm` displays information on a package
+
+`rpm -qpl mc-4.8.19-9.el8.x86_64.rpm` lists files in a package
+
+`rpm -qp mc-4.8.19-9.el8.x86_64.rpm --requires` shows required packages
+
+`rpm -qa` lists out all installed packages
+
+`rpm -ivh mc-4.8.19-9.el8.x86_64.rpm` install a package
+
+`rpm -q mc` query installed package
+
+`rpm -U mc` upgrades an newer version of the package
+
+`rpm -e mc` erases an installed package
+
+`rpm -Va` verify all installed packages
+
+`rpm2cpio mc-4.8.19-9.el8.x86_64.rpm | cpio -idmv` extracts the files from the rpm and saves it to the current directory
+
 
