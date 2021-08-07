@@ -44,9 +44,7 @@ Package file `.deb`
 
 `dpkg -i htop_2.1.0-3_amd64.deb` installs the specified package
 
-`dpkg --status htop` same as info but less information
-
-`dpkg --status htop` same as info but less information
+`dpkg --status htop` shows status about an installed package
 
 `dpkg -L nginx-common` list all files of the packag installed on the system
 
