@@ -1,5 +1,3 @@
-# Archive and Compression
-
 ## TAR
 `tar -cf content-bak.tar content-dir` create a tarball
 
