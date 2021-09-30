@@ -42,12 +42,39 @@
 
 `kill -9  42` sends sigkill signal to process with id 42
 
-## pkill
-
 `pkill http` sends a sigterm to all http processes
+
+`killall httpd` sends sigterm to all processes matching the name
+
+`killall -s 9 httpd` sends sigkill to all processes matching the name
+
+## Screen
+`screen` create a new screen session
+
+`CRT+A D` leave the screen session
+
+`screen -ls` show all screen sessions
+
+`screen -r <pid>` reconnect to a session
+
+## jobs
+
+`ping www.google.com > out.txt &` run command in the background
+
+`jobs` list jobs
+
+`jobs -l` list jobs and process id
+
+`fg <job-no>` bring job to the forground
+
+`bg` sends job to the background while it keeps running
 
 ## Other commands
 
 `uptime` shows how long the system is running. Shows also the avarage cpu usage
 
 `free -m` shows available memory and swap
+
+`watch -n 5 date` execute command every 5 seconds 
+
+`nohup ping www.google.com &` command executed with nohup do not get terminated if the terminal session ends. Output gets written to `nohup.out`
