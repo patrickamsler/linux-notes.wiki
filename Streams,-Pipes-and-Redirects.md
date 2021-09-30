@@ -27,3 +27,5 @@ Accepts input from stdin and other commands. Commonlz used with `find`
 `find . lib* -empty | xargs rm -f` pass list of empty files to rm command
 
 `grep -rl "lib" . | xargs -I {} mv {} /tmp` find all files that contain "lib" and mv them to /tmp directory
+
+`find ~ -name "*.sh" | xargs ls -al > scripts.txt` find all scripts in the home directory and print the paths with infos to a file
