@@ -34,6 +34,18 @@
 
 `pgrep -u username` show processes run by user
 
+## kill
+
+`kill 42` kills process with id 14 and all subprocesses (sigterm 15)
+
+`kill -l` list all signals that can be passed to the process
+
+`kill -9  42` sends sigkill signal to process with id 42
+
+## pkill
+
+`pkill http` sends a sigterm to all http processes
+
 ## Other commands
 
 `uptime` shows how long the system is running. Shows also the avarage cpu usage
