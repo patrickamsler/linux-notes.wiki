@@ -66,13 +66,13 @@ Virtual file system that lists every device that is attached to the system repre
 
 `lsblk -f` list block devices and show UUID
 
-### Partitioning with fdisk
-
-`fdisk -l /dev/sda` list information about the partition
-
 Device naming convention
 * https://help.ubuntu.com/lts/installation-guide/amd64/apcs04.html
 * https://help.ubuntu.com/lts/installation-guide/amd64/apds01.html
+
+### Partitioning with fdisk
+
+`fdisk -l /dev/sda` list information about the partition
 
 `fdisk /dev/nvme0n1` partition disk
 
