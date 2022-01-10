@@ -82,3 +82,6 @@ Device naming convention
 | 82           | Linux swap partitions     |
 | 8e           | Linux LVM Volumes         |
 
+### Partitioning with parted
+
+`parted /dev/nvme2n1` partition disk
