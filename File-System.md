@@ -47,10 +47,6 @@ Information about the systems hardware and kernel modules.
 
 `lsblk -f` Information about block devices
 
-Device naming convention
-* https://help.ubuntu.com/lts/installation-guide/amd64/apcs04.html
-* https://help.ubuntu.com/lts/installation-guide/amd64/apds01.html
-
 `mount` list all existing mounts
 
 `swapon --summary` information about the swap partition and files
@@ -64,4 +60,25 @@ Virtual file system that lists every device that is attached to the system repre
 
 `/dev/sda1` `/dev/sda2` partition one and two on the first hard disk. A stands for the first disk. The numbers indicate the partition.
 
+## Partitioning
+
+`lsblk` list block devices
+
+`lsblk -f` list block devices and show UUID
+
+### Partitioning with fdisk
+
 `fdisk -l /dev/sda` list information about the partition
+
+Device naming convention
+* https://help.ubuntu.com/lts/installation-guide/amd64/apcs04.html
+* https://help.ubuntu.com/lts/installation-guide/amd64/apds01.html
+
+`fdisk /dev/nvme0n1` partition disk
+
+| Partition ID |                           |
+|--------------|---------------------------|
+| 83           | standard Linux filesystem |
+| 82           | Linux swap partitions     |
+| 8e           | Linux LVM Volumes         |
+
