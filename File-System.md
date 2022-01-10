@@ -47,6 +47,10 @@ Information about the systems hardware and kernel modules.
 
 `lsblk -f` Information about block devices
 
+Device naming convention
+* https://help.ubuntu.com/lts/installation-guide/amd64/apcs04.html
+* https://help.ubuntu.com/lts/installation-guide/amd64/apds01.html
+
 `mount` list all existing mounts
 
 `swapon --summary` information about the swap partition and files
