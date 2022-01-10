@@ -71,6 +71,7 @@ Device naming convention
 * https://help.ubuntu.com/lts/installation-guide/amd64/apds01.html
 
 ### Partitioning with fdisk
+Creates partition with the old MBR partitioning scheme.
 
 `fdisk -l /dev/sda` list information about the partition
 
@@ -82,6 +83,13 @@ Device naming convention
 | 82           | Linux swap partitions     |
 | 8e           | Linux LVM Volumes         |
 
+### Partitioning with gdisk
+Similar commands as fdsik, but instead creates partition with the newer GPT partitioning scheme. 
+
+`gdisk  /dev/nvme1n1` create GPT partition with gdisk
+
 ### Partitioning with parted
 
 `parted /dev/nvme2n1` partition disk
+
+use `mklabel gpt` for GPT partitions, `mklabel msdos` for legacy MBR partitions
