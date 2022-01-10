@@ -78,7 +78,7 @@ Device naming convention
 
 | Partition ID |                           |
 |--------------|---------------------------|
-| 83           | standard Linux filesystem |
+| 83           | standard ext2 Linux filesystem |
 | 82           | Linux swap partitions     |
 | 8e           | Linux LVM Volumes         |
 
