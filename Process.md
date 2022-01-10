@@ -26,6 +26,12 @@
 
 `ps -efH ` shows processes with hierarchy formatted
 
+`ps aux`
+
+* a = show processes for all users
+* u = display the process's user/owner
+* x = also show processes not attached to a terminal
+
 ## pgrep
 
 `pgrep httpd` shows all process ids related to https
