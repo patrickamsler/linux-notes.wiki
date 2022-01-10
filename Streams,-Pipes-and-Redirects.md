@@ -22,7 +22,7 @@ Command that reads from stdin and writes to file and screen at the same time.
 `find . 2>&1 |tee /tmp/output.txt ` writes both stdout and stderr to screen and file
 
 ## xargs
-Accepts input from stdin and other commands. Commonlz used with `find`
+Accepts input from stdin and other commands. Commonly used with `find`
 
 `find . lib* -empty | xargs rm -f` pass list of empty files to rm command
 
