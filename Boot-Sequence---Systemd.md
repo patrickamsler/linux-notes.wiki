@@ -5,7 +5,7 @@
 4. init or systemd
 
 ### Legacy Grub
-Located in the master boot record, the first 512 bytes of the physical disk. `/boot/grup`. Configuration in grub.conf
+Located in the master boot record, the first 512 bytes of the physical disk. `/boot/grub`. Configuration in grub.conf
 
 1. Stage 1: `boot.img`
 2. Stage 1.5: `core.img`
