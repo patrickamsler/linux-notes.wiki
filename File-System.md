@@ -1,5 +1,5 @@
 ## File System
-![](https://github.com/patrickamsler/linux-notes/blob/master/images/linux-filesystem-hierarchy.jpeg?raw=true)
+![](https://github.com/patrickamsler/linux-notes/blob/master/images/linux-filesystem-hierarchy.jpg?raw=true)
 
 
 `/` root directory
