@@ -120,3 +120,18 @@ LABLE=SWAP  swap swap defaults 0 0
 
 `swapon --summary` information about the swap partition and files
 
+## Disk Usage
+
+`df -h` disk free in human readable format
+
+`df --total -h` disk usage total, including swap and memory
+
+`du -h` disk usage in human readable format
+
+`du -sh /media/shared/` disk usage of single directory
+
+`df -i` shows available und used inodes. Inodes are used to store metadata of the file system. Every file and directory requires an inode.
+
+`ll -i` show inodes a file and folders
+
+`du --inodes` shows with files and folders use
