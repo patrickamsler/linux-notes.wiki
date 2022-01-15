@@ -93,3 +93,22 @@ Similar commands as fdsik, but instead creates partition with the newer GPT part
 `parted /dev/nvme2n1` partition disk
 
 use `mklabel gpt` for GPT partitions, `mklabel msdos` for legacy MBR partitions
+
+## Swap Partition
+
+Create Swap Partition with `fdisk` `gdisk` or `parted`, select type of partition: 82
+
+`mkswap -L SWAPX /dev/nvme1n1p2` formats the partition to be used as swap partition, -L option sets a label with the name SWAP
+
+`swapon -L SWAPX` enable a swap partition with the given label, is disabled again after a restart
+
+`swapoff -L SWAPX` disables a swap partition
+
+`free -m` show available swap and memory
+
+To add swap partition permanently, add an entry to /etc/fstab. Reference partition either with label or UUID
+```
+LABLE=SWAP  swap swap defaults 0 0
+```
+`swapon -a` reload the /etc/fstab 
+
