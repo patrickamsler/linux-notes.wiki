@@ -95,6 +95,10 @@ Similar commands as fdsik, but instead creates partition with the newer GPT part
 
 use `mklabel gpt` for GPT partitions, `mklabel msdos` for legacy MBR partitions
 
+### File System
+
+`mkfs.ext4 -L SRV /dev/nvme2n1p1` set file system type of partition
+
 ## Swap Partition
 Swap can be either in a file or a partition. Creating a swap partition is recommended due to the better performance
 
