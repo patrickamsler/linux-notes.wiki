@@ -160,3 +160,4 @@ LABLE=SWAP  swap swap defaults 0 0
 
 `/etc/fstab` file to set permanent mount configurations
 
+`mount -a` mounts all partition that are configured in `/etc/fstab`
