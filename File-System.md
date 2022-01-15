@@ -1,4 +1,7 @@
 ## File System
+![](https://github.com/patrickamsler/linux-notes/blob/master/images/linux-filesystem-hierarchy.jpeg?raw=true)
+
+
 `/` root directory
 
 `/var` dynamic content such as log files
