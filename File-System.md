@@ -144,4 +144,17 @@ LABLE=SWAP  swap swap defaults 0 0
 
 `tune2fs -l /dev/sda2` list file system parameters
 
+## Mount
+
+`mount` shows all mount locations
+
+`mount -t ext4` shows all mount locations with ext4 file system
+
+`cat /etc/mtab` shows all mount locations, same as `mount` command
+
+`mount /dev/nvme2n1p1 /data` mount partition to directory data
+
+`umount /dev/nvme2n1p1 ` unmount partition
+
+`/etc/fstab` file to set permanent mount configurations
 
