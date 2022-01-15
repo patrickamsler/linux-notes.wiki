@@ -49,8 +49,6 @@ Information about the systems hardware and kernel modules.
 
 `mount` list all existing mounts
 
-`swapon --summary` information about the swap partition and files
-
 ### /dev
 Virtual file system that lists every device that is attached to the system represented as a file. Data from devices can be read with file operations. Every data written to a file will be redirected to the device. 
 
@@ -95,6 +93,7 @@ Similar commands as fdsik, but instead creates partition with the newer GPT part
 use `mklabel gpt` for GPT partitions, `mklabel msdos` for legacy MBR partitions
 
 ## Swap Partition
+Swap can be either in a file or a partition. Creating a swap partition is recommended due to the better performance
 
 Create Swap Partition with `fdisk` `gdisk` or `parted`, select type of partition: 82
 
@@ -111,4 +110,6 @@ To add swap partition permanently, add an entry to /etc/fstab. Reference partiti
 LABLE=SWAP  swap swap defaults 0 0
 ```
 `swapon -a` reload the /etc/fstab 
+
+`swapon --summary` information about the swap partition and files
 
