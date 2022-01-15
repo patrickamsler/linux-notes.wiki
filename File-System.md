@@ -135,3 +135,13 @@ LABLE=SWAP  swap swap defaults 0 0
 `ll -i` show inodes a file and folders
 
 `du --inodes` shows with files and folders use
+
+## File System Maintenance 
+
+`fsck -r LABEL=SRV` checks unmounted partitions
+
+`e2fsck -f /dev/nvme2n1p1` check ext2, ext3 and ext4 file systems
+
+`tune2fs -l /dev/sda2` list file system parameters
+
+
