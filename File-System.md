@@ -67,6 +67,8 @@ Virtual file system that lists every device that is attached to the system repre
 
 `lsblk -f` list block devices and show UUID
 
+`blkid /dev/nvme1n1p1` show partition ids
+
 Device naming convention
 * https://help.ubuntu.com/lts/installation-guide/amd64/apcs04.html
 * https://help.ubuntu.com/lts/installation-guide/amd64/apds01.html
