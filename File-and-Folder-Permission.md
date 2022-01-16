@@ -92,6 +92,5 @@ For umask 0022:
 
 ```
 drwxr-xr-x  2 patrick patrick 4096 Jan 16 10:47 .
-drwxr-xr-x 10 patrick patrick 4096 Jan 16 10:46 ..
 -rw-r--r--  1 patrick patrick    0 Jan 16 10:47 test.txt
 ```
