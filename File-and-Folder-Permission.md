@@ -62,6 +62,10 @@ If user harry or sally creates a new file, the file inherits the group owner shi
 -rwxrwS---  1 sally team    0 Jan 16 09:52 file1.txt
 ```
 
+### Sticky Bit
+This permission has a 't' in place of an 'x' in the other's column. This permission only allows the creator of a file to remove the file. Example is the `/tmp` directory.
+
+`chmod 1777 /srv/sticky` create sticky bit with leading 1
 
 ## Change Ownership
 
