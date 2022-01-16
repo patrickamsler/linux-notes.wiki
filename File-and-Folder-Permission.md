@@ -32,10 +32,12 @@
 
 `chmod 600 secret.txt` set permissions for user, group and others with octal values
 
-### User id bit
+### SUID - user id bit
 Files with an 's' in the place of the 'x' have set the user id bit. If the executable with the 's' bit is launched, it runs with the privileges of the file owner and not with the privileges of the user that started it. Example is `/usr/bin/passwd`, each user on the system can change the password, but to write to `/etc/passwd` root permission is needed.
 
 `chmod 4764 test.sh` leading 4 sets the user id bit. 
+
+`chmod u+s test.sh` set the user id bit 
 
 ```sh
 -rwsrw-r--  1 patrick patrick    0 Jan 16 09:52 test.sh
@@ -44,7 +46,20 @@ Files with an 's' in the place of the 'x' have set the user id bit. If the execu
 `chmod 0764 test.sh` leading 0 unsets the user id bit
 
 ```sh
--rwxrw-r--  1 patrick patrick    0 Jan 16 09:52 
+-rwxrw-r--  1 patrick patrick    0 Jan 16 09:52 test.sh
+```
+
+### GUID - group id bit
+Files and folders with the 's' in the place of the 'x' permission within the groups's column. Useful for shared group directories. 
+
+`chmod -R 2770 /srv/team` set recursively the group bit with a leading 2
+
+`chmod -R g+s /srv/team` set recursively the group bit
+
+If user harry or sally creates a new file, the file inherits the group owner ship of the directory
+```sh
+-rwxrwS---  1 harry team    0 Jan 16 09:52 file1.txt
+-rwxrwS---  1 sally team    0 Jan 16 09:52 file1.txt
 ```
 
 
