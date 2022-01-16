@@ -30,6 +30,8 @@
 
 `/usr/lib` contains libraries needed by `/usr/bin`
 
+`/usr/local/lib` contains libraries needed by `/usr/local/bin`
+
 ## Pseudo File System
 Directories created in memory and mounted after boot sequence.
 
