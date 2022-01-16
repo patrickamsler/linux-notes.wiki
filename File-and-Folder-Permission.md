@@ -10,10 +10,11 @@
 * 0 = no permission
 
 **File Types**
-* – : regular file.
-* d : directory.
-* c : character device file.
-* b : block device file.
-* s : local socket file.
-* p : named pipe.
-* l : symbolic link.
+* – = regular file
+* d = directory
+* c = character device file
+* b = block device file
+* s = local socket file
+* p = named pipe
+* l = symbolic link
+
