@@ -19,7 +19,9 @@
 ### Binaries
 `/bin` essential binaries that must be present when booting
 
-`/usr/bin` additional binaries such as firefox (/usr may be on a different partition)
+`/usr/bin` distribution-managed additional binaries such as firefox (/usr may be on a different partition)
+
+`/usr/local/bin` additional binaries not managed by the package manager
 
 `/sbin` contains essential system administration binaries intended to run by the root user
 
