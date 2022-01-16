@@ -32,6 +32,12 @@
 
 `chmod 600 secret.txt` set permissions for user, group and others with octal values
 
+`chmod 4764 test.sh` leading 4 sets the user id bit
+
+```sh
+-rwsrw-r--  1 patrick patrick    0 Jan 16 09:52 test.sh
+```
+
 ## Change Ownership
 
 The only user that can change ownership of files is the root account
