@@ -79,3 +79,19 @@ The only user that can change ownership of files is the root account
 
 `chgrp username test.txt` change group of file
 
+## Default Permissions
+
+* 777 = default permission for directories
+* 666 = default permission for files
+
+`umask` show umask
+
+For umask 0022:
+* Directories: 777 - 0022 = 755
+* Files: 666 - 0022 = 644
+
+```
+drwxr-xr-x  2 patrick patrick 4096 Jan 16 10:47 .
+drwxr-xr-x 10 patrick patrick 4096 Jan 16 10:46 ..
+-rw-r--r--  1 patrick patrick    0 Jan 16 10:47 test.txt
+```
