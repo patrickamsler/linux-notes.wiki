@@ -32,7 +32,7 @@
 
 `chmod 600 secret.txt` set permissions for user, group and others with octal values
 
-`chmod 4764 test.sh` leading 4 sets the user id bit
+`chmod 4764 test.sh` leading 4 sets the user id bit. Files with an 's' in the place of the 'x' have set the user id bit. If the executable with the 's' bit is launched, it runs with the privileges of the file owner and not with the privileges of the user that started it. 
 
 ```sh
 -rwsrw-r--  1 patrick patrick    0 Jan 16 09:52 test.sh
