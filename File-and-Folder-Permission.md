@@ -18,3 +18,29 @@
 * p = named pipe
 * l = symbolic link
 
+## Change Mode
+
+`chmod o-r secret.txt` remove read permission from others
+
+`chmod g+w secret.txt` add write permission to group
+
+`chmod -R o-r Documents/*` recursively remove read permission from others in given folder
+
+`chmod u+x secret.txt` add execute permission for user
+
+`chmod +x secret.txt` add execute permission for user, group and others
+
+`chmod 600 secret.txt` set permissions for user, group and others with octal values
+
+## Change Ownership
+
+The only user that can change ownership of files is the root account
+
+`chown username:groupname test.txt` change user and group of file
+
+`chown username test.txt` change user of file
+
+`chown :groupname test.txt` change group of file
+
+`chgrp username test.txt` change group of file
+
