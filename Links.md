@@ -1,5 +1,7 @@
 # Links
 
+![](https://github.com/patrickamsler/linux-notes/blob/master/images/f7Ijz.jpeg?raw=true)
+
 ## Soft Links
 A special file that points to an existing file. If the original file is removed, the soft link is broken.
 
