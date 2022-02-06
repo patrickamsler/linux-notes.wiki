@@ -69,13 +69,19 @@ Virtual file system that lists every device that is attached to the system repre
 
 `/dev/sda1` `/dev/sda2` partition one and two on the first hard disk. A stands for the first disk. The numbers indicate the partition.
 
+## Locate
+
+`locate passwd` search local database for files and folders matching the string
+
+`updatedb` update the database that the locate commands uses
+
 ## Partitioning
 
 `lsblk` list block devices
 
 `lsblk -f` list block devices and show UUID
 
-`blkid /dev/nvme1n1p1` show partition ids
+`blkid /dev/nvme1n1p1` show partition IDs
 
 Device naming convention
 * https://help.ubuntu.com/lts/installation-guide/amd64/apcs04.html
