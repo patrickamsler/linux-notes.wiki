@@ -6,20 +6,24 @@
 
 `/var` dynamic content such as log files
 
-`/home/user1` each user on the system gets an home directory
+`/home/user1` each user on the system gets a home directory
+
+`/root` home directory for the root user
 
 `/boot` Linux kernel, GRUB and supporting files
 
 `/opt` optional software
 
-`/etc` system-wide configuration files. User specifc configuration is stored in the users home directory
+`/etc` system-wide configuration files. User specific configuration is stored in the user's home directory
 
 `/usr` user binaries and read-only data
+
+`/srv` server files such as HTML
 
 ### Binaries
 `/bin` essential binaries that must be present when booting
 
-`/usr/bin` distribution-managed additional binaries such as firefox (/usr may be on a different partition)
+`/usr/bin` distribution-managed additional binaries such as Firefox (/usr may be on a different partition)
 
 `/usr/local/bin` additional binaries not managed by the package manager
 
@@ -41,7 +45,7 @@ Contains information about processes. One directory per process/PID.
 `cat /proc/1/cmdline` shows the command that started the process
 
 ### /sys
-Information about the systems hardware and kernel modules.
+Information about the system's hardware and kernel modules.
 
 ## Devices
 `df` Reports on drive capacities and used and free space.
@@ -61,7 +65,7 @@ Virtual file system that lists every device that is attached to the system repre
 
 `echo test > /dev/stdout` redirects to stdout
 
-`/dev/sda` first hard disk that the Kernel can recognize. SD stands for sata disk.
+`/dev/sda` first hard disk that the Kernel can recognize. SD stands for SATA disk.
 
 `/dev/sda1` `/dev/sda2` partition one and two on the first hard disk. A stands for the first disk. The numbers indicate the partition.
 
@@ -86,7 +90,7 @@ Creates partition with the old MBR partitioning scheme.
 
 | Partition ID |                           |
 |--------------|---------------------------|
-| 83           | standard ext2 Linux filesystem |
+| 83           | standard ext2 Linux file system |
 | 82           | Linux swap partitions     |
 | 8e           | Linux LVM Volumes         |
 
@@ -136,7 +140,7 @@ LABLE=SWAP  swap swap defaults 0 0
 
 `du -sh /media/shared/` disk usage of single directory
 
-`df -i` shows available und used inodes. Inodes are used to store metadata of the file system. Every file and directory requires an inode.
+`df -i` shows available and used inodes. Inodes are used to store metadata of the file system. Every file and directory requires an inode.
 
 `ll -i` show inodes a file and folders
 
