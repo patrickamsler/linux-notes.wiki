@@ -83,4 +83,4 @@
 
 `watch -n 5 date` execute command every 5 seconds 
 
-`nohup ping www.google.com &` command executed with nohup do not get terminated if the terminal session ends. Output gets written to `nohup.out`
+`nohup ping www.google.com &` commands executed with nohup do not get terminated if the terminal session ends. Output gets written to `nohup.out`
